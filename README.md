@@ -3,7 +3,7 @@
 **PhD student in Agronomic Modelling**\
 Higher School of Technology, Sidi Bennour · Chouaib Doukkali University · Morocco
 
-[LinkedIn](https://www.linkedin.com/in/amine-ezziani-9ba9a027b/) · [ORCID iD 0009-0004-6356-7757](https://orcid.org/0009-0004-6356-7757)
+[LinkedIn](https://www.linkedin.com/in/amine-ezziani-9ba9a027b/) · [ORCID iD 0009-0004-6356-7757](https://orcid.org/0009-0004-6356-7757) · [ResearchGate](https://www.researchgate.net/profile/Amine-Ezziani-2)
 
 I study how combining process-based crop models with machine learning can improve predictions of crop growth and water needs. My goal is to support sustainable agriculture in Morocco by helping farmers decide when to sow and whether to irrigate.
 
